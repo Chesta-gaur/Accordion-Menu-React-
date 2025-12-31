@@ -65,7 +65,7 @@ Aspiring Frontend Developer | React Learner
 
 ## live link
    ```bash
-   
+   https://accordion-menu-react.netlify.app/
 
 ## ⭐ If you find this project helpful, consider giving it a star!
 
